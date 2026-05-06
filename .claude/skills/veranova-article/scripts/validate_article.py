@@ -47,13 +47,21 @@ KEYWORD_MAX_OCCURRENCES = 12
 
 H1_RE = re.compile(r"<h1[\s>]", re.IGNORECASE)
 H2_RE = re.compile(r"<h2[\s>]", re.IGNORECASE)
-FAQ_RE = re.compile(r"<h2[^>]*>\s*preguntas frecuentes\s*</h2>", re.IGNORECASE)
+FAQ_RE = re.compile(
+    r"<h2[^>]*>\s*(?:preguntas frecuentes|frequently asked questions|faqs?)\s*</h2>",
+    re.IGNORECASE,
+)
 A_TAG_RE = re.compile(r'<a\s+[^>]*href="([^"]+)"[^>]*>(.*?)</a>', re.IGNORECASE | re.DOTALL)
 STYLE_ATTR_RE = re.compile(r'\sstyle\s*=', re.IGNORECASE)
 CLASS_ATTR_RE = re.compile(r'\sclass\s*=', re.IGNORECASE)
 SCRIPT_RE = re.compile(r"<script[\s>]", re.IGNORECASE)
 INLINE_STYLE_RE = re.compile(r"<style[\s>]", re.IGNORECASE)
-BAD_ANCHOR_RE = re.compile(r"^(click aqu[ií]|aqu[ií]|este producto|comprar|comprar ahora|leer m[áa]s)\s*$", re.IGNORECASE)
+MALFORMED_TAG_RE = re.compile(r"</h[1-6]<", re.IGNORECASE)
+BAD_ANCHOR_RE = re.compile(
+    r"^(click aqu[ií]|aqu[ií]|este producto|comprar|comprar ahora|leer m[áa]s|"
+    r"click here|here|this product|buy now|shop now|read more|learn more)\s*$",
+    re.IGNORECASE,
+)
 
 
 def _strip_html(html: str) -> str:
@@ -144,6 +152,8 @@ def validate(article: dict, keyword_hint: str | None = None) -> tuple[list[str],
         warnings.append("body_html contiene atributos class=\"…\" (no recomendado).")
     if SCRIPT_RE.search(body) or INLINE_STYLE_RE.search(body):
         errors.append("body_html contiene <script> o <style>; prohibidos.")
+    if MALFORMED_TAG_RE.search(body):
+        errors.append("body_html contiene una etiqueta de cierre malformada (e.g. '</h3<p>' en vez de '</h3><p>').")
 
     # palabras
     text = _strip_html(body)

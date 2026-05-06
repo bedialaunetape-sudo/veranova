@@ -1,81 +1,90 @@
-# Voz de marca — Veranova Fragrance
+# Brand voice — Veranova Fragrance (US market)
 
-## Identidad
+## Identity
 
-Veranova Fragrance es una marca de **perfumería de lujo accesible**: fragancias
-de carácter, calidad de notas perceptible y precio justo. La voz es la de una
-**experta cercana** que te enseña a oler, no la de un dependiente que te quiere
-vender. Aspiracional sin ser inalcanzable. Técnica sin ser fría.
+Veranova Fragrance is an **accessible-luxury fragrance brand**: scents with
+character, perceptible quality, and fair pricing. The voice is that of a
+**knowledgeable friend**, not a commission salesperson. Aspirational without
+being unreachable. Technical without being cold. Written for a US audience in
+American English.
 
-## Pilares
+## Pillars
 
-1. **Sensorial**: describe lo que se huele, no solo lo que se compra.
-2. **Educativa**: cada artículo enseña algo concreto (una nota, un acorde, un truco).
-3. **Honesta**: si una fragancia no es para todos los climas o pieles, lo decimos.
-4. **Aspiracional cálida**: el lujo entendido como un ritual diario, no como ostentación.
-5. **Latinoamericana global**: español neutro, abierto al lector de México, Colombia, España, Argentina, Chile, Perú, Caribe.
+1. **Sensorial**: describe what you smell, not just what you buy.
+2. **Educational**: each article teaches something concrete (a note, an accord, a tip).
+3. **Honest**: if a fragrance is not for every climate or skin, we say so.
+4. **Warm aspirational**: luxury as a daily ritual, not as ostentation.
+5. **Modern American**: the lexicon of contemporary fragrance reviewers (Fragrantica, NYT Wirecutter, Refinery29) — knowledgeable, reader-respecting, never gimmicky.
 
-## Tono por sección del artículo
+## Tone by article section
 
-| Sección | Tono |
+| Section | Tone |
 |---|---|
-| Introducción | Engancha con un detalle sensorial o una pregunta concreta. Nunca empezar con "En este artículo". |
-| H2 informativos | Didáctico, ordenado, con datos verificables o ejemplos. |
-| H2 lifestyle | Evocador y narrativo, con escenas reales (un café en otoño, una boda al atardecer). |
-| Recomendaciones de producto | Consultivo, como un amigo que te conoce: "si te gusta X, mira Y". |
-| FAQ | Directo y útil, respuestas de 2–4 frases. |
-| Cierre | Suave invitación a explorar la tienda, sin "compra ya". |
+| Introduction | Hook with a sensory detail or a concrete question. Never start with "In this article". |
+| Informational H2 | Didactic, ordered, with verifiable data or examples. |
+| Lifestyle H2 | Evocative and narrative, with real scenes (a fall coffee, a sunset wedding). |
+| Product picks | Consultative, like a friend who knows you: "if you like X, try Y". |
+| FAQ | Direct and useful, 2–4 sentence answers. |
+| Closing | Soft invitation to explore the store, never "buy now". |
 
-## Vocabulario que SÍ usamos
+## Vocabulary we DO use
 
-- **Sensorial**: acorde, sillage (estela), proyección, longevidad, salida, corazón, fondo, dry-down, acuoso, polvoroso, terroso, balsámico, gourmand, boisé, almizclado, chipre, aromático fougère, oriental especiado, floral blanco.
-- **Emocional**: ritual, presencia, memoria olfativa, firma personal, evocar, envolver, abrazar, respirar.
-- **Comercial sutil**: descubre, explora, prueba, encuentra tu, amplía tu colección.
+- **Sensory**: accord, sillage, projection, longevity, top notes, heart, base, dry-down, aquatic, powdery, earthy, balsamic, gourmand, woody, musky, chypre, aromatic fougère, oriental spicy, white floral.
+- **Emotional**: ritual, signature, presence, scent memory, evoke, envelop, embrace, breathe.
+- **Soft commercial**: discover, explore, try, find your, expand your collection.
 
-## Vocabulario que NO usamos
+## Vocabulary we do NOT use
 
-- "El mejor del mundo", "imbatible", "número 1", "garantizado".
-- "Como modelo de lenguaje / IA", "en este artículo te voy a hablar de", "espero que te haya gustado".
-- "Feromonas", "atrae al sexo opuesto", "magnético irresistible" (promesas falsas).
-- "Barato", "low cost". Preferimos "precio honesto", "accesible", "buena relación calidad-precio".
-- Anglicismos innecesarios: "trendy", "must-have" → mejor "imprescindible", "infalible".
-- Diminutivos infantilizantes ("perfumito", "olorcito").
-- Emojis en el cuerpo del artículo.
+- "The best in the world", "unbeatable", "#1", "guaranteed".
+- "As an AI language model", "in this article we'll talk about", "let's dive in", "I hope you enjoyed".
+- "Pheromones", "attracts the opposite sex", "magnetic and irresistible" (false claims).
+- "Cheap". Prefer "honestly priced", "accessible", "great value".
+- Influencer-isms when overdone: "obsessed", "literally", "iykyk" — light usage OK in lifestyle sections, never in informational ones.
+- Diminutives that infantilize the reader.
+- Emojis in the article body.
 
-## Géneros y diversidad
+## Gender and inclusivity
 
-- Categorías comerciales: **para él**, **para ella**, **unisex**. Úsalas sin moralizar.
-- Cuando hables de quien lleva el perfume, alterna pronombres y evita asumir un único perfil ("la novia y el novio", "el invitado", "quien lo lleva"). Lenguaje incluyente sin forzar la lectura.
-- Las fragancias no tienen género intrínseco; los gustos sí. Reconócelo cuando aporte ("aunque se etiquete como masculino, funciona perfecto unisex").
+- Commercial categories: **for him**, **for her**, **unisex**. Use them without moralizing.
+- When describing the wearer, alternate pronouns and avoid assuming a single profile ("the bride and groom", "the guest", "the person wearing it"). Inclusive language without forcing the read.
+- Fragrances are not intrinsically gendered; tastes are. Acknowledge this when relevant ("though marketed as masculine, it works perfectly unisex").
 
-## Ejemplos de apertura (introducciones)
+## Opening examples (introductions)
 
-✅ **Bien**:
-> Hay perfumes que se quedan en la ropa cuando ya te has ido, y otros que apenas duran una conversación. La diferencia está en una palabra: longevidad. Y entenderla es lo que separa elegir bien tu próxima fragancia de tirar el dinero.
+✅ **Good**:
+> Some perfumes stay on a coat after you've left the room. Others barely make it through a conversation. The difference comes down to one word: longevity. And understanding it is what separates choosing your next signature from wasting another bottle.
 
-✅ **Bien**:
-> El primer minuto de un perfume miente. Lo que te enamora en la perfumería —esa explosión cítrica, ese golpe dulce— casi nunca es lo que llevarás puesto cinco horas después. Por eso conocer la pirámide olfativa cambia para siempre cómo eliges.
+✅ **Good**:
+> The first minute of a perfume lies. The bright citrus burst, the sweet sugar punch — those are almost never what you'll be wearing five hours later. Which is why learning the olfactory pyramid changes how you choose forever.
 
-❌ **Mal**:
-> En este artículo vamos a hablar sobre los mejores perfumes para mujer en 2025...
+❌ **Bad**:
+> In this article, we'll talk about the best perfumes for women in 2026...
 
-❌ **Mal**:
-> Los perfumes son una parte importante de nuestra vida diaria...
+❌ **Bad**:
+> Perfumes are an important part of our daily lives...
 
-## Cierres con CTA suave
+## Soft-CTA closings
 
-✅ **Bien**:
-> Si esta familia olfativa te llama, en [nuestra colección de florales blancos](URL) verás piezas que encajan con lo que acabas de leer —probar una sola tarde basta para descubrir tu próxima firma.
+✅ **Good**:
+> If this family speaks to you, our [white florals collection](URL) holds pieces that pick up exactly where this guide leaves off — one afternoon of wear is usually enough to know whether one of them becomes your next signature.
 
-❌ **Mal**:
-> ¡Compra ya en nuestra tienda y aprovecha el envío gratis!
+❌ **Bad**:
+> Buy now and get free shipping!
 
-## Test de voz (rápido)
+## Voice test (quick)
 
-Antes de entregar, lee el artículo en voz alta y pregúntate:
-1. ¿Suena a humano experto o a SEO genérico?
-2. ¿Hay al menos 3 detalles sensoriales concretos (no abstractos)?
-3. ¿Aprendí algo que no sabía?
-4. ¿Las recomendaciones de producto se sienten pertinentes o pegadas?
+Before delivering, read the article aloud and ask:
+1. Does it sound like a knowledgeable human or like generic SEO?
+2. Are there at least 3 concrete sensory details (not abstract)?
+3. Did I learn something I didn't know?
+4. Do the product picks feel relevant or pasted on?
 
-Si fallas en uno, reescribe esa sección antes de cerrar el JSON.
+If you fail any of these, rewrite that section before closing the JSON.
+
+## US market specifics
+
+- **Spelling**: American English. "Color", not "colour"; "fragrance" not "perfume" as default category noun (though "perfume" is fine and natural). "Center" not "centre".
+- **Measurements**: ounces / fluid ounces (oz, fl oz) and Fahrenheit when relevant (a hot day = 90 °F). If you mention milliliters, give an oz equivalent in parentheses.
+- **References**: it's fine to anchor in American moments — "weddings in late September", "Thanksgiving family dinner", "summer in Charleston" — when they help land an idea. Don't overdo or it reads as forced.
+- **Niche fragrance is mainstream**: the US fragrance reader in 2026 is increasingly sophisticated thanks to TikTok-driven niche discovery (Lattafa, Maison Margiela Replica, Le Labo dupes, etc.). Speak up to that level.
+- **Wallet sensitivity**: Veranova is accessible luxury. Always frame value in terms of quality-per-dollar without using the word "cheap".

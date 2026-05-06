@@ -1,0 +1,86 @@
+name: Publish article batch (5 trending posts)
+
+# Manual workflow that publishes every JSON draft inside data/drafts/ in a single run.
+# - Uses the same secrets/vars as the daily workflow.
+# - DALL-E 3 (or Pexels/Unsplash) generates each cover image at run time.
+# - On success, drafts are moved to data/drafts/_published/ and the move is committed.
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Generate previews only (do not publish to Shopify)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: batch-blog
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Validate every draft
+        run: |
+          set -e
+          shopt -s nullglob
+          drafts=(data/drafts/*.json)
+          if [ ${#drafts[@]} -eq 0 ]; then
+            echo "No drafts found in data/drafts/"
+            exit 1
+          fi
+          for f in "${drafts[@]}"; do
+            kw=$(python -c "import json,sys; print(json.load(open(sys.argv[1]))['topic_brief']['primary_keyword'])" "$f")
+            echo "→ Validating $f (keyword: $kw)"
+            python .claude/skills/veranova-article/scripts/validate_article.py "$f" "$kw"
+          done
+
+      - name: Publish batch
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SHOPIFY_ACCESS_TOKEN: ${{ secrets.SHOPIFY_ACCESS_TOKEN }}
+          SHOPIFY_STORE_DOMAIN: ${{ secrets.SHOPIFY_STORE_DOMAIN }}
+          SHOPIFY_BLOG_HANDLE: ${{ vars.SHOPIFY_BLOG_HANDLE }}
+          SHOPIFY_API_VERSION: ${{ vars.SHOPIFY_API_VERSION }}
+          ARTICLE_AUTHOR: ${{ vars.ARTICLE_AUTHOR }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: python scripts/publish_batch.py
+
+      - name: Commit archived drafts and history
+        if: ${{ !inputs.dry_run }}
+        run: |
+          set -e
+          if [[ -n "$(git status --porcelain data/drafts data/published_topics.json)" ]]; then
+            git config user.name  "veranova-bot"
+            git config user.email "veranova-bot@users.noreply.github.com"
+            git add data/drafts data/published_topics.json
+            git commit -m "chore: batch publish $(date -u +%F) — archive drafts, update history"
+            git push origin HEAD:${GITHUB_REF_NAME}
+          else
+            echo "No changes to commit."
+          fi
