@@ -42,7 +42,6 @@ from pathlib import Path
 from typing import Any
 
 import requests
-from anthropic import Anthropic
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 HISTORY_PATH = REPO_ROOT / "data" / "published_topics.json"
@@ -452,6 +451,7 @@ def main() -> None:
     site_url = os.environ.get("SITE_URL", "https://veranovafragrance.com").rstrip("/")
     dry_run = os.environ.get("DRY_RUN") == "1"
 
+    from anthropic import Anthropic  # lazy import (allows reusing helpers without the SDK installed)
     claude = Anthropic(api_key=anthropic_key)
     shop = ShopifyClient(store_domain=shopify_domain, access_token=shopify_token, api_version=api_version)
 
